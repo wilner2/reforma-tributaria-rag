@@ -1,0 +1,25 @@
+{
+  "name": "reforma-tributaria-rag",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "ingest": "tsx --env-file=.env src/scripts/ingerir.ts",
+    "perguntar": "tsx --env-file=.env src/scripts/perguntar.ts",
+    "avaliar": "tsx --env-file=.env src/scripts/avaliar.ts",
+    "test": "tsx --test --env-file=.env 'src/**/*.test.ts'"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.0",
+    "@langchain/langgraph": "^0.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.1",
+    "typescript": "^5.6.0"
+  }
+}
