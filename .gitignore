@@ -2,3 +2,5 @@
 node_modules/
 dist/
 indice-vetorial/
+avaliacao/relatorios/
+.claude/settings.local.json

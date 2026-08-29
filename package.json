@@ -8,12 +8,14 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "ingest": "tsx --env-file=.env src/scripts/ingerir.ts",
-    "perguntar": "tsx --env-file=.env src/scripts/perguntar.ts",
-    "avaliar": "tsx --env-file=.env src/scripts/avaliar.ts",
-    "test": "tsx --test --env-file=.env 'src/**/*.test.ts'"
+    "ingest": "tsx --env-file=.env src/interfaces/cli/ingerir.ts",
+    "perguntar": "tsx --env-file=.env src/interfaces/cli/perguntar.ts",
+    "avaliar": "tsx --env-file=.env src/interfaces/cli/avaliar.ts",
+    "test": "tsx --test --env-file=.env 'tests/unit/**/*.test.ts'",
+    "test:e2e": "tsx --test --env-file=.env --test-concurrency=1 --test-timeout=300000 'tests/e2e/**/*.test.ts'"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^0.122.0",
     "@langchain/core": "^0.3.0",
     "@langchain/langgraph": "^0.2.0"
   },
