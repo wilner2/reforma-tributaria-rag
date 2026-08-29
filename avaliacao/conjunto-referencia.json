@@ -1,0 +1,152 @@
+[
+  {
+    "id": "ibs-definicao",
+    "categoria": "definicao",
+    "pergunta": "O que é o IBS e quem tem competência para instituí-lo?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "ec132", "artigo": "156-A" }]
+  },
+  {
+    "id": "comite-gestor",
+    "categoria": "administracao",
+    "pergunta": "O que é o Comitê Gestor do IBS e qual sua natureza jurídica?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "ec132", "artigo": "156-B" }]
+  },
+  {
+    "id": "composicao-comite-gestor",
+    "categoria": "administracao",
+    "pergunta": "Como Estados, Distrito Federal e Municípios são representados na instância máxima de deliberação do Comitê Gestor do IBS?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "ec132", "artigo": "156-B" }],
+    "perguntaRelacionada": "comite-gestor"
+  },
+  {
+    "id": "imposto-seletivo-fiscalizacao",
+    "categoria": "administracao",
+    "pergunta": "Qual órgão administra e fiscaliza o Imposto Seletivo?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "lc214", "artigo": "411" }]
+  },
+  {
+    "id": "nao-cumulatividade",
+    "categoria": "principios",
+    "pergunta": "O IBS é cumulativo ou não cumulativo?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "ec132", "artigo": "156-A" }]
+  },
+  {
+    "id": "cesta-basica-criacao",
+    "categoria": "definicao",
+    "pergunta": "O que é a Cesta Básica Nacional de Alimentos?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "ec132", "artigo": "8º" }]
+  },
+  {
+    "id": "cesta-basica-aliquota-zero",
+    "categoria": "aliquota",
+    "pergunta": "Quais produtos têm alíquota zero de IBS e CBS por integrarem a Cesta Básica Nacional de Alimentos?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "lc214", "artigo": "125" }],
+    "perguntaRelacionada": "cesta-basica-criacao"
+  },
+  {
+    "id": "split-payment",
+    "categoria": "arrecadacao",
+    "pergunta": "Em que momento ocorre a segregação e o recolhimento do IBS e da CBS no split payment?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "lc214", "artigo": "34" }]
+  },
+  {
+    "id": "split-payment-condicoes",
+    "categoria": "arrecadacao",
+    "pergunta": "Em que condições é possível realizar o split payment na liquidação financeira de uma operação iniciada por plataforma digital?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "lc214", "artigo": "22" }],
+    "perguntaRelacionada": "split-payment"
+  },
+  {
+    "id": "fato-gerador-importacao",
+    "categoria": "fato-gerador",
+    "pergunta": "Quando se considera ocorrido o fato gerador do IBS e da CBS na importação de bens materiais?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "lc214", "artigo": "67" }]
+  },
+  {
+    "id": "operacoes-onerosas",
+    "categoria": "fato-gerador",
+    "pergunta": "O IBS e a CBS incidem sobre quais tipos de operações?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "lc214", "artigo": "4º" }]
+  },
+  {
+    "id": "aliquota-referencia",
+    "categoria": "aliquota",
+    "pergunta": "O que é a alíquota de referência do IBS e quem a fixa?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "ec132", "artigo": "156-A" }]
+  },
+  {
+    "id": "fixacao-aliquotas-entes",
+    "categoria": "aliquota",
+    "pergunta": "Quem fixa a alíquota da CBS e quem fixa a alíquota do IBS?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "lc214", "artigo": "14" }]
+  },
+  {
+    "id": "imunidade-templos",
+    "categoria": "imunidade",
+    "pergunta": "Operações realizadas por templos de qualquer culto são imunes ao IBS e à CBS?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "lc214", "artigo": "9º" }]
+  },
+  {
+    "id": "mecanismo-pagamento-automatizado",
+    "categoria": "arrecadacao",
+    "pergunta": "Existe algum mecanismo automatizado de pagamento do IBS e da CBS oferecido pelo Comitê Gestor e pela RFB?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "lc214", "artigo": "30" }]
+  },
+  {
+    "id": "extincao-debitos",
+    "categoria": "arrecadacao",
+    "pergunta": "Quais são as modalidades de extinção dos débitos do IBS e da CBS?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "lc214", "artigo": "27" }]
+  },
+  {
+    "id": "combustiveis-regime-especifico",
+    "categoria": "regime-especifico",
+    "pergunta": "Como funciona a incidência do IBS sobre combustíveis e lubrificantes?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "ec132", "artigo": "156-A" }]
+  },
+  {
+    "id": "prestadores-pagamento-eletronico",
+    "categoria": "arrecadacao",
+    "pergunta": "Prestadores de serviços de pagamento eletrônico têm alguma obrigação relacionada ao IBS e à CBS nas transações que processam?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "lc214", "artigo": "31" }]
+  },
+  {
+    "id": "contabilidade-registro-credito",
+    "categoria": "creditamento",
+    "pergunta": "Para que uma operação gere direito a crédito, desde quando ela precisa estar registrada na contabilidade do contribuinte?",
+    "comSuporte": true,
+    "citacoesEsperadas": [{ "norma": "lc214", "artigo": "47" }]
+  },
+  {
+    "id": "itbi-decadencia-sem-suporte",
+    "categoria": "fora-do-escopo",
+    "pergunta": "Quais são os prazos de decadência e caducidade aplicáveis ao ITBI?",
+    "comSuporte": false,
+    "citacoesEsperadas": []
+  },
+  {
+    "id": "maior-fisico-sem-suporte",
+    "categoria": "fora-do-escopo",
+    "pergunta": "Quem é o maior físico da história?",
+    "comSuporte": false,
+    "citacoesEsperadas": []
+  }
+]
