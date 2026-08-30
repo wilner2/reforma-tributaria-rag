@@ -25,15 +25,13 @@ infraestrutura — o foco aqui é o comportamento do agente, não banco de dados
   a similaridade é calculada, sem caixa-preta de índice aproximado.
 - **Clean Architecture + SOLID como regra do projeto**: `domain` (entidades e portas, sem I/O),
   `application` (casos de uso e grafo), `infrastructure` (Ollama, Claude, índice JSON, leitura de
-  corpus) e `interfaces` (CLIs) — ver [ADR-0001](docs/adr/0001-clean-architecture-solid.md) e
-  `CLAUDE.md`.
+  corpus) e `interfaces` (CLIs) 
 - **Embedding local, geração via Claude**: `nomic-embed-text` roda localmente no Ollama (não há API
   de embeddings da Anthropic, e nunca foi o gargalo de qualidade). Reformulação, avaliação de
   relevância, geração e verificação de grounding usam Claude (`ClaudeChatProvider`, padrão
   `claude-haiku-4-5`) — testado originalmente com `llama3.1` local, que se mostrou pouco confiável
   em tarefas de julgamento estruturado (o mesmo contexto correto era julgado "suficiente" numa
-  tentativa e "insuficiente" noutra) — ver `docs/evidencias/T-018-e2e-ollama-real.md` para o
-  histórico completo da investigação que motivou a troca.
+  tentativa e "insuficiente" noutra)
 - **Grafo com ciclo condicional de verdade (LangGraph `StateGraph`), não uma chain**: reformular
   pergunta → recuperar → avaliar relevância dos documentos → se insuficiente, reformular de novo e
   tentar de outra forma → gerar resposta com citação → checar se a resposta é fiel ao contexto
@@ -53,7 +51,7 @@ Pré-requisitos: Ollama rodando (só para embeddings) — via [instalação nati
 via Docker Compose (abaixo, mais simples de reproduzir) — e uma chave de API da Anthropic
 (`ANTHROPIC_API_KEY`) para a geração/avaliação/reformulação/grounding via Claude.
 
-### Opção A — Docker Compose (recomendado, para o Ollama)
+### Docker Compose (recomendado, para o Ollama)
 
 ```bash
 cp .env.example .env   # preencher ANTHROPIC_API_KEY
@@ -71,18 +69,6 @@ npm run perguntar -- "o que é o IBS?"
 o modelo baixado (volta a estar disponível no próximo `up`, graças ao volume `ollama_dados`). Para
 descartar o modelo também, use `docker compose down -v`.
 
-### Opção B — Ollama instalado localmente
-
-```bash
-cp .env.example .env   # preencher ANTHROPIC_API_KEY
-npm install
-
-ollama pull nomic-embed-text   # único modelo necessário — geração/avaliação usam Claude, não Ollama
-
-# colocar os textos em corpus/ antes deste passo — ver seção Corpus acima
-npm run ingest
-npm run perguntar -- "o que é o IBS?"
-```
 
 ### Comandos comuns (qualquer opção)
 
